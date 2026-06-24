@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat IA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/images/favicon.png">
+</head>
+
+<body>
+    <div class="chat-container">
+        <h1>Chat IA</h1>
+          <button id="reset-chat-button" class="reset-button">
+          Nouvelle Conversation
+          </button>
+
+        <div id="chat-messages" class="chat-messages">
+          <!-- Message de l'utilisateur -->
+          <div class="message user-message">
+          <p>Salut ! Comment ça va ?</p>
+          </div>
+        
+          <!-- Message de l'IA -->
+          <div class="message assistant-message">
+          <p>Je vais bien, merci ! Et vous ?</p>
+          </div>
+          
+          <!-- Autre message de l'utilisateur -->
+          <div class="message user-message">
+          <p>Une autre question.</p>
+          </div>
+
+          <div id="loader" class="loader-hidden">
+            <!-- Information: la classe 'loader-hidden' sera utilisée par JS pour masquer
+            le loader -->
+            <div class="spinner"></div>
+            <p>L'IA est en train d'écrire...</p>
+            </div>
+        </div>
+
+        <div id="loading-indicator" class="loading-indicator" style="display: none;">
+            En attente de réponse...
+
+        </div>
+
+
+        <form id="chat-form" class="chat-form">
+
+          <div>
+            <input type="text" id="user-input" placeholder="Écrivez votre message..." autocomplete="off">
+            <button class="bouton" type="submit">Envoyer</button>
+          </div>
+        </form>
+    </div>
+    <div id="chat-messages">
+
+    </div>
+
+    <!-- Dans index.html, on va créer un <footer> à la fin du body -->
+      <footer>
+        <button id="theme-toggle-button" class="footer-button">
+        Thème Sombre/Clair
+        </button>
+      </footer>
+      
+      
+
+    <script src="javascript/api.js" type="module"></script>
+</body>
+
+
+</html>
